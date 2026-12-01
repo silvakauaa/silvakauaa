@@ -40,23 +40,20 @@ const kaua = {
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=silvakauaa&show_icons=true&hide_border=true&bg_color=0d1117&title_color=5ec4a3&icon_color=5ec4a3&text_color=c9d1d9&rank_icon=github&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=silvakauaa&layout=compact&hide_border=true&bg_color=0d1117&title_color=5ec4a3&text_color=c9d1d9&langs_count=6" />
+<img height="180" src="./profile-summary-card-output/github_dark/3-stats.svg" />
+<img height="180" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" />
 
 <img src="https://streak-stats.demolab.com?user=silvakauaa&hide_border=true&background=0d1117&ring=5ec4a3&fire=5ec4a3&currStreakLabel=5ec4a3&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=silvakauaa&hide_border=true&bg_color=0d1117&color=c9d1d9&line=5ec4a3&point=ffffff&area=true&area_color=5ec4a3" />
+<img width="100%" src="./profile-summary-card-output/github_dark/0-profile-details.svg" />
 
 </div>
 
-### 📌 Projetos em destaque
+### 🐍 Contribuições
 
 <div align="center">
 
-<a href="https://github.com/silvakauaa/BlogCodelandia"><img src="https://github-readme-stats.vercel.app/api/pin/?username=silvakauaa&repo=BlogCodelandia&hide_border=true&bg_color=0d1117&title_color=5ec4a3&icon_color=5ec4a3&text_color=c9d1d9" /></a>
-<a href="https://github.com/silvakauaa/xbox-website"><img src="https://github-readme-stats.vercel.app/api/pin/?username=silvakauaa&repo=xbox-website&hide_border=true&bg_color=0d1117&title_color=5ec4a3&icon_color=5ec4a3&text_color=c9d1d9" /></a>
-<a href="https://github.com/silvakauaa/qr-code-challenge"><img src="https://github-readme-stats.vercel.app/api/pin/?username=silvakauaa&repo=qr-code-challenge&hide_border=true&bg_color=0d1117&title_color=5ec4a3&icon_color=5ec4a3&text_color=c9d1d9" /></a>
-<a href="https://github.com/silvakauaa/portoflioDevExample"><img src="https://github-readme-stats.vercel.app/api/pin/?username=silvakauaa&repo=portoflioDevExample&hide_border=true&bg_color=0d1117&title_color=5ec4a3&icon_color=5ec4a3&text_color=c9d1d9" /></a>
+<img width="100%" src="https://raw.githubusercontent.com/silvakauaa/silvakauaa/output/snake-dark.svg" />
 
 </div>
 
