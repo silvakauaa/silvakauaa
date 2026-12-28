@@ -1,75 +1,13 @@
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-  <img src="./assets/banner-light.svg" width="100%" alt="Kauã Silva, desenvolvedor front-end em Cuiabá, MT. Sites que levam o cliente direto pro WhatsApp." />
-</picture>
-</p>
+<p><img src="./assets/capa.svg" width="100%" alt="Kauã Silva, desenvolvedor front-end em Cuiabá, MT" /></p>
 
-Crio sites e landing pages para pequenos negócios. Também sou analista de implantação na **Movere Software**, onde acompanho a entrada de novos clientes no sistema.
+Crio sites e landing pages para pequenos negócios e trabalho com implantação de sistemas na **Movere Software**.
 
-**Precisa de um site?** [Fala comigo no LinkedIn](https://www.linkedin.com/in/kauaweb/).
+<p><a href="https://silvakauaa.github.io/wolf-barbearia-site/"><img src="./assets/wolf.svg" width="50%" alt="Wolf Barbearia: agendamento pelo WhatsApp e painel de gestão. React, TypeScript e Tailwind." /></a><a href="https://previa-site-do-rovell.vercel.app"><img src="./assets/rovell.svg" width="50%" alt="Rovell Marinho: site de personal trainer e atleta. HTML, CSS e JavaScript." /></a></p>
 
-## Projetos
+<p><a href="https://silvakauaa.github.io/gustavo-fotografia-portfolio/"><img src="./assets/gustavo.svg" width="50%" alt="Gustavo Rocha: portfólio de fotógrafo e videomaker. HTML, CSS e JavaScript." /></a><a href="https://silvakauaa.github.io/luna-estetica-site/"><img src="./assets/luna.svg" width="50%" alt="Luna Estética: site de clínica com agendamento. React, TypeScript e Tailwind." /></a></p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://silvakauaa.github.io/wolf-barbearia-site/"><img src="./assets/wolf.webp" width="100%" alt="Página inicial da Wolf Barbearia" /></a>
-      <br /><br />
-      <b>Wolf Barbearia</b><br />
-      Agendamento online pelo WhatsApp e painel para gerenciar fila, clientes e equipe.<br />
-      <sub>React, TypeScript, Tailwind</sub><br /><br />
-      <a href="https://silvakauaa.github.io/wolf-barbearia-site/">Ver site</a> · <a href="https://github.com/silvakauaa/wolf-barbearia-site">Código</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://previa-site-do-rovell.vercel.app"><img src="./assets/rovell.webp" width="100%" alt="Página inicial do site de Rovell Marinho" /></a>
-      <br /><br />
-      <b>Rovell Marinho</b><br />
-      Site de personal trainer, com treino presencial, consultoria online e ficha de inscrição.<br />
-      <sub>HTML, CSS, JavaScript</sub><br /><br />
-      <a href="https://previa-site-do-rovell.vercel.app">Ver site</a> · <a href="https://github.com/silvakauaa/rovell-site">Código</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://silvakauaa.github.io/luna-estetica-site/"><img src="./assets/luna.webp" width="100%" alt="Página inicial da Luna Estética" /></a>
-      <br /><br />
-      <b>Luna Estética</b><br />
-      Site de clínica, com tratamentos, resultados, depoimentos e agendamento.<br />
-      <sub>React, TypeScript, Tailwind</sub><br /><br />
-      <a href="https://silvakauaa.github.io/luna-estetica-site/">Ver site</a> · <a href="https://github.com/silvakauaa/luna-estetica-site">Código</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://silvakauaa.github.io/gustavo-fotografia-portfolio/"><img src="./assets/gustavo.webp" width="100%" alt="Página inicial do portfólio de Gustavo Rocha" /></a>
-      <br /><br />
-      <b>Gustavo Rocha Fotografia</b><br />
-      Portfólio de fotógrafo e videomaker, com galeria e tema claro ou escuro.<br />
-      <sub>HTML, CSS, JavaScript</sub><br /><br />
-      <a href="https://silvakauaa.github.io/gustavo-fotografia-portfolio/">Ver site</a> · <a href="https://github.com/silvakauaa/gustavo-fotografia-portfolio">Código</a>
-    </td>
-  </tr>
-</table>
+<p><a href="https://silvakauaa.github.io/restaurante-oriental-site/"><img src="./assets/foodjp.svg" width="50%" alt="FoodJP: site de restaurante japonês. HTML, Sass e JavaScript." /></a><a href="https://github.com/silvakauaa/arenaLAN/tree/primeira-pessoa"><img src="./assets/arena.svg" width="50%" alt="Arena LAN: jogo 3D multiplayer com cenários brasileiros. Three.js, Node.js e WebSocket." /></a></p>
 
-**Outros projetos**
+<p><img src="./assets/tecnologias.svg" width="100%" alt="React, TypeScript, JavaScript, HTML, CSS, Sass, Tailwind, Vite, Three.js, Node.js, Git e Figma" /></p>
 
-- [FoodJP](https://silvakauaa.github.io/restaurante-oriental-site/): landing page de restaurante japonês, com cardápio e pratos populares.
-- [Hágnys](https://silvakauaa.github.io/hagny-designer-site/): página de agendamento para designer de sobrancelhas.
-- [Arena LAN](https://github.com/silvakauaa/arenaLAN/tree/primeira-pessoa): jogo multiplayer 3D que roda no navegador, em rede local. Three.js e Node.js.
-
-## Tecnologias
-
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-  <img src="./assets/stack-light.svg" width="100%" alt="HTML, CSS, Sass, JavaScript, TypeScript, React, Tailwind, Vite, Three.js, Node.js, Git e Figma" />
-</picture>
-</p>
-
-## Atividade
-
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/0-profile-details.svg" />
-  <img src="./profile-summary-card-output/github/0-profile-details.svg" width="100%" alt="Contribuições de Kauã Silva no GitHub no último ano" />
-</picture>
-</p>
+<p><a href="https://www.linkedin.com/in/kauaweb/"><img src="./assets/contato.svg" width="100%" alt="Precisa de um site? Falar no LinkedIn" /></a></p>
