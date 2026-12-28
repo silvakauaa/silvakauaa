@@ -1,77 +1,68 @@
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-  <img src="./assets/banner-light.svg" width="100%" alt="Kauã Silva. Front-end em Cuiabá. Faço sites que levam o cliente direto pra conversa no WhatsApp." />
-</picture>
-</p>
+<p><img src="./assets/banner.svg" width="100%" alt="Kauã Silva. Front-end em Cuiabá. Sites, sistemas e um FPS brasileiro." /></p>
 
-Sou analista de implantação na **Movere Software** e desenvolvedor front-end freelancer em Cuiabá, MT. Crio sites e landing pages para pequenos negócios: barbearia, estética, personal trainer, fotógrafo, restaurante.
+Faço sites para pequenos negócios e, nas horas vagas, um jogo de tiro que roda no navegador. De dia, sou analista de implantação na Movere Software.
 
-**[Fala comigo no LinkedIn](https://www.linkedin.com/in/kauaweb/)** se você precisa de um site ou quer trocar uma ideia sobre front-end.
+**[Fala comigo no LinkedIn](https://www.linkedin.com/in/kauaweb/)**
 
-## Projetos
+## Arena LAN
 
-### [Arena LAN](https://github.com/silvakauaa/arenaLAN)
+<a href="https://github.com/silvakauaa/arenaLAN/tree/primeira-pessoa"><img src="./assets/arena-lan.webp" width="100%" alt="Gameplay do Arena LAN: tiroteio em primeira pessoa por uma rua de casinhas coloridas e pela Laje das Pipas" /></a>
 
-FPS tático que roda no navegador, para jogar com os amigos na mesma rede. Tem 4 modos, 2 mapas, 6 armas, granadas e bots com 3 dificuldades. O servidor valida cada tiro e compensa a latência. Feito com Three.js, Node.js e WebSocket.
+Tiroteio na laje, na feira e na ladeira do Pelô. Um abre a sala, os amigos na mesma rede entram pelo navegador.
 
-<a href="https://github.com/silvakauaa/arenaLAN"><img src="./assets/arena-lan.jpg" width="100%" alt="Partida de Arena LAN em primeira pessoa: um bot corre entre contêineres, com minimapa, placar e munição na tela" /></a>
+**5 mapas, 11 armas e 50 uniformes**, incluindo Saci, Curupira, onça, Carnaval, Cangaço e Boitatá:
+
+<p><img src="./assets/skins.webp" width="100%" alt="Seis personagens do jogo: Saci, Curupira, Onça, Carnaval, Cangaço e Boitatá" /></p>
+
+Feito com Three.js e Node.js. **[Ver o código](https://github.com/silvakauaa/arenaLAN/tree/primeira-pessoa)**
+
+## Sites no ar
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://silvakauaa.github.io/wolf-barbearia-site/"><img src="./assets/wolf.jpg" width="100%" alt="Página inicial da Wolf Barbearia" /></a>
-      <br /><br /><b>Wolf Barbearia</b><br />
-      Agendamento online pelo WhatsApp e painel para gerenciar fila, clientes e equipe. React, TypeScript e Tailwind.<br />
-      <a href="https://silvakauaa.github.io/wolf-barbearia-site/">Ver site</a> · <a href="https://github.com/silvakauaa/wolf-barbearia-site">Código</a>
+      <br /><br />
+      <b><a href="https://silvakauaa.github.io/wolf-barbearia-site/">Wolf Barbearia</a></b><br />
+      Agendamento pelo WhatsApp e painel de gestão. <a href="https://github.com/silvakauaa/wolf-barbearia-site">Código</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://previa-site-do-rovell.vercel.app"><img src="./assets/rovell.jpg" width="100%" alt="Página inicial do site do personal trainer Rovell Marinho" /></a>
-      <br /><br /><b>Rovell Marinho</b><br />
-      Site de personal trainer e atleta, com treino presencial, consultoria online e ficha de inscrição. HTML, CSS e JavaScript.<br />
-      <a href="https://previa-site-do-rovell.vercel.app">Ver site</a> · <a href="https://github.com/silvakauaa/rovell-site">Código</a>
+      <a href="https://previa-site-do-rovell.vercel.app"><img src="./assets/rovell.jpg" width="100%" alt="Página inicial do site de Rovell Marinho" /></a>
+      <br /><br />
+      <b><a href="https://previa-site-do-rovell.vercel.app">Rovell Marinho</a></b><br />
+      Personal trainer e atleta de fisiculturismo. <a href="https://github.com/silvakauaa/rovell-site">Código</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://gerador-de-flyer.vercel.app"><img src="./assets/flyer.jpg" width="100%" alt="Editor do Gerador de Flyers com a prévia de um flyer de vaga" /></a>
-      <br /><br /><b>Gerador de Flyers</b><br />
-      Monta flyers de vaga de emprego com QR Code e exporta em PNG ou PDF, sem backend. JavaScript puro.<br />
-      <a href="https://gerador-de-flyer.vercel.app">Usar</a> · <a href="https://github.com/silvakauaa/gerador-de-flyer">Código</a>
+      <a href="https://silvakauaa.github.io/gustavo-fotografia-portfolio/"><img src="./assets/gustavo.jpg" width="100%" alt="Página inicial do portfólio de Gustavo Rocha" /></a>
+      <br /><br />
+      <b><a href="https://silvakauaa.github.io/gustavo-fotografia-portfolio/">Gustavo Rocha</a></b><br />
+      Portfólio de fotógrafo e videomaker. <a href="https://github.com/silvakauaa/gustavo-fotografia-portfolio">Código</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://silvakauaa.github.io/gustavo-fotografia-portfolio/"><img src="./assets/gustavo.jpg" width="100%" alt="Página inicial do portfólio do fotógrafo Gustavo Sousa Rocha" /></a>
-      <br /><br /><b>Gustavo Rocha Fotografia</b><br />
-      Portfólio de fotógrafo e videomaker, com galeria e tema claro ou escuro. HTML, CSS e JavaScript.<br />
-      <a href="https://silvakauaa.github.io/gustavo-fotografia-portfolio/">Ver site</a> · <a href="https://github.com/silvakauaa/gustavo-fotografia-portfolio">Código</a>
+      <a href="https://silvakauaa.github.io/luna-estetica-site/"><img src="./assets/luna.jpg" width="100%" alt="Página inicial da Luna Estética" /></a>
+      <br /><br />
+      <b><a href="https://silvakauaa.github.io/luna-estetica-site/">Luna Estética</a></b><br />
+      Clínica com tratamentos e agendamento. <a href="https://github.com/silvakauaa/luna-estetica-site">Código</a>
     </td>
   </tr>
 </table>
 
-Também no ar: [Luna Estética](https://silvakauaa.github.io/luna-estetica-site/), [FoodJP](https://silvakauaa.github.io/restaurante-oriental-site/) e [Hágnys Sobrancelhas](https://silvakauaa.github.io/hagny-designer-site/).
+Tem mais: [FoodJP](https://silvakauaa.github.io/restaurante-oriental-site/) e [Hágnys Sobrancelhas](https://silvakauaa.github.io/hagny-designer-site/).
 
-## Tecnologias
+## Com o que eu trabalho
 
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-  <img src="./assets/stack-light.svg" width="100%" alt="HTML, CSS, Sass, JavaScript, TypeScript, React, Tailwind, Vite, Three.js, Node.js, Git e Figma" />
+  <img src="./assets/stack-light.svg" width="100%" alt="React, TypeScript, JavaScript, Three.js, Node.js, Tailwind, Sass, HTML, CSS e Figma" />
 </picture>
 </p>
-
-Agora estou me aprofundando em React e TypeScript.
-
-## Atividade
 
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/0-profile-details.svg" />
-  <img src="./profile-summary-card-output/github/0-profile-details.svg" width="100%" alt="Gráfico de contribuições de Kauã Silva no GitHub no último ano" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/silvakauaa/silvakauaa/output/snake-dark.svg" />
+  <img src="./profile-summary-card-output/github/0-profile-details.svg" width="100%" alt="Contribuições de Kauã Silva no GitHub no último ano" />
 </picture>
 </p>
-
-<details>
-<summary>Soltar a cobrinha 🐍</summary>
-<br />
-<img src="https://raw.githubusercontent.com/silvakauaa/silvakauaa/output/snake-dark.svg" width="100%" alt="Animação de uma cobra comendo o gráfico de contribuições" />
-</details>
