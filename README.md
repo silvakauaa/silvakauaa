@@ -1,68 +1,77 @@
-<div align="center">
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <img src="./assets/banner-light.svg" width="100%" alt="Kauã Silva. Front-end em Cuiabá. Faço sites que levam o cliente direto pra conversa no WhatsApp." />
+</picture>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:5ec4a3&height=160&section=header&text=Kauã%20Silva&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Front-End%20Developer%20·%20Analista%20de%20Implantação&descSize=15&descAlignY=60" width="100%" />
+Sou analista de implantação na **Movere Software** e desenvolvedor front-end freelancer em Cuiabá, MT. Crio sites e landing pages para pequenos negócios: barbearia, estética, personal trainer, fotógrafo, restaurante.
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=5EC4A3&center=true&vCenter=true&width=500&lines=Construindo+websites+limpos+e+responsivos;HTML+%C2%B7+CSS+%C2%B7+SCSS+%C2%B7+JavaScript;Sempre+aprendendo+algo+novo+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
+**[Fala comigo no LinkedIn](https://www.linkedin.com/in/kauaweb/)** se você precisa de um site ou quer trocar uma ideia sobre front-end.
 
-<br/>
+## Projetos
 
-<a href="https://www.linkedin.com/in/kauaweb/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=5ec4a3" /></a>
-<img src="https://img.shields.io/badge/Cuiabá%20·%20MT-0d1117?style=for-the-badge&logo=googlemaps&logoColor=5ec4a3" />
-<img src="https://komarev.com/ghpvc/?username=silvakauaa&style=for-the-badge&color=5ec4a3&label=VISITAS" />
+### [Arena LAN](https://github.com/silvakauaa/arenaLAN)
 
-</div>
+FPS tático que roda no navegador, para jogar com os amigos na mesma rede. Tem 4 modos, 2 mapas, 6 armas, granadas e bots com 3 dificuldades. O servidor valida cada tiro e compensa a latência. Feito com Three.js, Node.js e WebSocket.
 
----
+<a href="https://github.com/silvakauaa/arenaLAN"><img src="./assets/arena-lan.jpg" width="100%" alt="Partida de Arena LAN em primeira pessoa: um bot corre entre contêineres, com minimapa, placar e munição na tela" /></a>
 
-### 👨‍💻 Sobre mim
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://silvakauaa.github.io/wolf-barbearia-site/"><img src="./assets/wolf.jpg" width="100%" alt="Página inicial da Wolf Barbearia" /></a>
+      <br /><br /><b>Wolf Barbearia</b><br />
+      Agendamento online pelo WhatsApp e painel para gerenciar fila, clientes e equipe. React, TypeScript e Tailwind.<br />
+      <a href="https://silvakauaa.github.io/wolf-barbearia-site/">Ver site</a> · <a href="https://github.com/silvakauaa/wolf-barbearia-site">Código</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://previa-site-do-rovell.vercel.app"><img src="./assets/rovell.jpg" width="100%" alt="Página inicial do site do personal trainer Rovell Marinho" /></a>
+      <br /><br /><b>Rovell Marinho</b><br />
+      Site de personal trainer e atleta, com treino presencial, consultoria online e ficha de inscrição. HTML, CSS e JavaScript.<br />
+      <a href="https://previa-site-do-rovell.vercel.app">Ver site</a> · <a href="https://github.com/silvakauaa/rovell-site">Código</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://gerador-de-flyer.vercel.app"><img src="./assets/flyer.jpg" width="100%" alt="Editor do Gerador de Flyers com a prévia de um flyer de vaga" /></a>
+      <br /><br /><b>Gerador de Flyers</b><br />
+      Monta flyers de vaga de emprego com QR Code e exporta em PNG ou PDF, sem backend. JavaScript puro.<br />
+      <a href="https://gerador-de-flyer.vercel.app">Usar</a> · <a href="https://github.com/silvakauaa/gerador-de-flyer">Código</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://silvakauaa.github.io/gustavo-fotografia-portfolio/"><img src="./assets/gustavo.jpg" width="100%" alt="Página inicial do portfólio do fotógrafo Gustavo Sousa Rocha" /></a>
+      <br /><br /><b>Gustavo Rocha Fotografia</b><br />
+      Portfólio de fotógrafo e videomaker, com galeria e tema claro ou escuro. HTML, CSS e JavaScript.<br />
+      <a href="https://silvakauaa.github.io/gustavo-fotografia-portfolio/">Ver site</a> · <a href="https://github.com/silvakauaa/gustavo-fotografia-portfolio">Código</a>
+    </td>
+  </tr>
+</table>
 
-```js
-const kaua = {
-  cargo:      "Analista de Implantação @ Movere Software",
-  freela:     "Criação de websites e landing pages",
-  local:      "Cuiabá - MT 🇧🇷",
-  focoAtual:  ["Front-End", "UI limpa", "Responsividade"],
-  aprendendo: ["React", "TypeScript"],
-};
-```
+Também no ar: [Luna Estética](https://silvakauaa.github.io/luna-estetica-site/), [FoodJP](https://silvakauaa.github.io/restaurante-oriental-site/) e [Hágnys Sobrancelhas](https://silvakauaa.github.io/hagny-designer-site/).
 
-### 🛠️ Stack
+## Tecnologias
 
-<div align="center">
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+  <img src="./assets/stack-light.svg" width="100%" alt="HTML, CSS, Sass, JavaScript, TypeScript, React, Tailwind, Vite, Three.js, Node.js, Git e Figma" />
+</picture>
+</p>
 
-<img src="https://skillicons.dev/icons?i=html,css,sass,js,ts,react,git,github,figma,vscode&theme=dark" />
+Agora estou me aprofundando em React e TypeScript.
 
-</div>
+## Atividade
 
-### 📊 Estatísticas
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/0-profile-details.svg" />
+  <img src="./profile-summary-card-output/github/0-profile-details.svg" width="100%" alt="Gráfico de contribuições de Kauã Silva no GitHub no último ano" />
+</picture>
+</p>
 
-<div align="center">
-
-<img height="180" src="./profile-summary-card-output/github_dark/3-stats.svg" />
-<img height="180" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" />
-
-<img src="https://streak-stats.demolab.com?user=silvakauaa&hide_border=true&background=0d1117&ring=5ec4a3&fire=5ec4a3&currStreakLabel=5ec4a3&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" />
-
-<img width="100%" src="./profile-summary-card-output/github_dark/0-profile-details.svg" />
-
-</div>
-
-### 🐍 Contribuições
-
-<div align="center">
-
-<img width="100%" src="https://raw.githubusercontent.com/silvakauaa/silvakauaa/output/snake-dark.svg" />
-
-</div>
-
----
-
-<div align="center">
-
-💬 **Bora trocar uma ideia?** Me chama no [LinkedIn](https://www.linkedin.com/in/kauaweb/)!
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5ec4a3,100:0d1117&height=100&section=footer" width="100%" />
-
-</div>
+<details>
+<summary>Soltar a cobrinha 🐍</summary>
+<br />
+<img src="https://raw.githubusercontent.com/silvakauaa/silvakauaa/output/snake-dark.svg" width="100%" alt="Animação de uma cobra comendo o gráfico de contribuições" />
+</details>
